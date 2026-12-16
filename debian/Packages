@@ -802,6 +802,32 @@ Priority: optional
 Description: Scala CLI
 
 Package: scala-cli
+Version: 1.20.0
+Architecture: amd64
+Maintainer: scala-cli@virtuslab.com
+Filename: ./scala-cli_1.20.0.deb
+Size: 35284200
+MD5sum: deaa3fdbf05433bba78265350e17f510
+SHA1: b648c93ca575a2d9b15ae5ac3f907f4c6a524b56
+SHA256: 45ac941c03d5d7d7098c2e66411035222f2a15db4b6b56b3049bc858e60c270f
+Section: devel
+Priority: optional
+Description: Scala
+
+Package: scala-cli
+Version: 1.20.0
+Architecture: arm64
+Maintainer: scala-cli@virtuslab.com
+Filename: ./scala-cli_1.20.0_arm64.deb
+Size: 33935928
+MD5sum: 42b2b4deb91b4fd7c5fc4be165dc45cd
+SHA1: 096706d1331531098d1fe05ff279bbe487502542
+SHA256: 45f9f92fdfc8789e50a1e4f974e5fc4416a12add3a4f939aa0f38c1f165f3cdd
+Section: devel
+Priority: optional
+Description: Scala
+
+Package: scala-cli
 Version: 1.3.0
 Architecture: all
 Maintainer: scala-cli@virtuslab.com
